@@ -7,6 +7,5 @@ public class myname {
 		Scanner input = new Scanner(System.in);
 		String myname = input.nextLine();
 		System.out.println("Your name is " + myname);
-	
 	}
 }
